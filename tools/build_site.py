@@ -36,8 +36,8 @@ PAGES = {
                       'The people beyond the stage who shape how Auckland New Ballet’s work looks and sounds, '
                       'including Zara Ridley, the Kulios Ensemble and Gracie Lewis.'),
     'programmes': ('/programmes/', 'Folklore: Upcoming Programmes',
-                   'Folklore, a ballet in two acts by Auckland New Ballet, touring Whanganui, Waiheke Island and '
-                   'Tauranga this summer, with Quiet Matinees and evening performances.'),
+                   'Folklore, a ballet in two acts by Auckland New Ballet, touring Whanganui and Waiheke Island '
+                   'this summer, with Quiet Matinees and evening performances.'),
     'donate': ('/donate/', 'Ways to Donate',
                'Support Auckland New Ballet. Our freelance dancers cover the cost of their own pointe shoes, and '
                'every donation, large or small, makes a world of difference.'),
